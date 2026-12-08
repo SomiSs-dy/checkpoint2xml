@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notebook>
+  <offices>
+    <office code="msk">Москва, главный офис</office>
+    <office code="spb">Санкт-Петербург, филиал</office>
+  </offices>
+
+  <person id="1" office="msk">
+    <name>
+      <first>Иван</first>
+      <surname>Петров</surname>
+    </name>
+    <address>
+      <city>Москва</city>
+      <street>ул. Тверская, д. 1</street>
+      <index>123456</index>
+    </address>
+    <phones>
+      <phone type="work">123-45-67</phone>
+      <phone type="home">234-56-78</phone>
+    </phones>
+  </person>
+
+  <person id="2" office="spb">
+    <name>
+      <first>Пётр</first>
+      <surname>Иванов</surname>
+    </name>
+    <address>
+      <index>654321</index>
+      <city>Санкт-Петербург</city>
+      <street>Невский пр., д. 10</street>
+    </address>
+    <phones>
+      <phone>345-67-89</phone>
+    </phones>
+  </person>
+</notebook>
